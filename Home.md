@@ -5,3 +5,4 @@ Argomenti:
 * Java Fundamentals
 * OOP
 * ...
+Vedi il [programma completo del corso](programma_corso).
